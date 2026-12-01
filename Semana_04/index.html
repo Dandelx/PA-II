@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Mi Portafolio Profesional</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+
+        .portada {
+            background: linear-gradient(135deg, #e9d8ff, #d5f7f2, #fff0d5);
+            min-height: 85vh;
+        }
+
+        .foto-perfil {
+            width: 200px;
+            height: 260px;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .texto-morado {
+            color: #6f42c1;
+        }
+
+        .tarjeta-proyecto {
+            transition: transform .3s;
+        }
+
+        .tarjeta-proyecto:hover {
+            transform: translateY(-5px);
+        }
+
+        @media (min-width: 992px) {
+            .foto-perfil {
+                width: 200px;
+                height: 260px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold texto-morado" href="#inicio">
+                <i class="bi bi-stars"></i> Mi portafolio
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false"
+                aria-label="Mostrar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#habilidades">Habilidades</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#formacion">Formación</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="btn btn-primary rounded-pill px-4" href="#contacto">
+                            Contactarme
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="portada d-flex align-items-center py-5">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+
+                <div class="col-12 col-lg-8">
+
+                    <span class="badge rounded-pill text-bg-light text-primary p-3">
+                        <i class="bi bi-lightning-charge-fill"></i>
+                        Estudiante en formación
+                    </span>
+
+                    <h1 class="display-3 fw-bold mt-4">
+                        ¡Hola! Soy<br>
+                        <span class="text-primary">Elvia Collantes</span>
+                    </h1>
+
+                    <h3 class="fw-semibold mt-3">
+                        Estudiante de Ingeniería de Sistemas
+                    </h3>
+
+                    <p class="lead mt-3">
+                        Me interesa la tecnología, el desarrollo web y la
+                        creación de soluciones digitales. Me encuentro en
+                        constante aprendizaje y busco desarrollar nuevas
+                        habilidades que me permitan crecer profesionalmente.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a href="#proyectos" class="btn btn-primary btn-lg rounded-pill">
+                            Ver mis proyectos
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#contacto" class="btn btn-outline-primary btn-lg rounded-pill">
+                            Contacto
+                        </a>
+                    </div>
+
+                    <div class="mt-4">
+                        <span class="badge text-bg-primary p-2 me-1">
+                            Desarrollo web
+                        </span>
+
+                        <span class="badge text-bg-success p-2 me-1">
+                            Aprendizaje continuo
+                        </span>
+
+                        <span class="badge text-bg-warning p-2">
+                            Creatividad
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="col-12 col-lg-4 text-center">
+
+                    <img src="img/foto-perfil.png"
+                        alt="Fotografía de perfil"
+                        width="200"
+                        height="260"
+                        class="foto-perfil img-fluid rounded-pill border border-5 border-white shadow-lg">
+
+                    <div class="mt-3">
+                        <span class="badge text-bg-info rounded-pill p-2">
+                            <i class="bi bi-stars"></i>
+                            Con ganas de aprender y crecer
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="sobre-mi" class="py-5">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <span class="badge text-bg-primary rounded-pill p-2">
+                        CONÓCEME
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-3">
+                        Sobre mí
+                    </h2>
+
+                    <p class="text-secondary">
+                        Un poco sobre mi perfil y mis intereses.
+                    </p>
+                </div>
+
+                <div class="row align-items-stretch g-4">
+
+                    <div class="col-12 col-lg-7">
+                        <div class="card border-0 shadow h-100">
+                            <div class="card-body p-4 p-lg-5">
+
+                                <h3 class="text-primary">
+                                    Una estudiante con metas y curiosidad
+                                </h3>
+
+                                <p class="mt-3">
+                                    Actualmente me encuentro cursando la carrera de
+                                    Ingeniería de Sistemas (IV CICLO) en la Universidad
+                                    Nacional de Cajamarca, una carrera que me permite
+                                    explorar el mundo de la tecnología, la programación
+                                    y los sistemas de información.
+                                </p>
+
+                                <p>
+                                    Me gusta aprender nuevas herramientas, desarrollar
+                                    proyectos académicos y descubrir formas de combinar
+                                    la creatividad y el arte con la lógica.
+                                </p>
+
+                                <p class="mb-0">
+                                    Busco seguir fortaleciendo mis conocimientos,
+                                    desarrollando proyectos, para así asumir nuevos
+                                    retos y prepararme para mi futuro profesional.
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+
+                        <h3 class="text-primary mb-4">
+                            Mis intereses y motivaciones
+                        </h3>
+
+                        <div class="row row-cols-1 row-cols-sm-2 g-3">
+
+                            <div class="col">
+                                <div class="card text-center border-0 shadow-sm h-100">
+                                    <div class="card-body p-3">
+                                        <i class="bi bi-laptop display-4 text-primary"></i>
+                                        <h5 class="mt-3">Tecnología</h5>
+                                        <p class="small text-secondary mb-0">
+                                            Interés por el mundo digital
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card text-center border-0 shadow-sm h-100">
+                                    <div class="card-body p-3">
+                                        <i class="bi bi-palette display-4 text-danger"></i>
+                                        <h5 class="mt-3">Creatividad</h5>
+                                        <p class="small text-secondary mb-0">
+                                            Ideas y diseño
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card text-center border-0 shadow-sm h-100">
+                                    <div class="card-body p-3">
+                                        <i class="bi bi-people display-4 text-success"></i>
+                                        <h5 class="mt-3">Colaboración</h5>
+                                        <p class="small text-secondary mb-0">
+                                            Trabajo en equipo
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card text-center border-0 shadow-sm h-100">
+                                    <div class="card-body p-3">
+                                        <i class="bi bi-book display-4 text-warning"></i>
+                                        <h5 class="mt-3">Aprendizaje</h5>
+                                        <p class="small text-secondary mb-0">
+                                            Mejora constante
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="py-5 bg-light">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <span class="badge text-bg-success rounded-pill p-2">
+                        TODO SOBRE MIS
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-3">
+                        Habilidades
+                    </h2>
+
+                    <p class="text-secondary">
+                        Conocimientos y competencias que estoy desarrollando.
+                    </p>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                    <div class="col">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+
+                                <i class="bi bi-code-slash display-4 text-primary"></i>
+
+                                <h4 class="mt-3">Desarrollo web</h4>
+
+                                <p class="text-secondary">
+                                    Fundamentos para estructurar y diseñar páginas web.
+                                </p>
+
+                                <span class="badge text-bg-primary">HTML</span>
+                                <span class="badge text-bg-info">CSS</span>
+                                <span class="badge text-bg-dark">Bootstrap</span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+
+                                <i class="bi bi-terminal display-4 text-danger"></i>
+
+                                <h4 class="mt-3">Programación</h4>
+
+                                <p class="text-secondary">
+                                    Aprendizaje de lógica y fundamentos de programación.
+                                </p>
+
+                                <span class="badge text-bg-danger">Algoritmos</span>
+                                <span class="badge text-bg-warning">Lógica</span>
+                                <span class="badge text-bg-secondary">JavaScript</span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+
+                                <i class="bi bi-diagram-3 display-4 text-success"></i>
+
+                                <h4 class="mt-3">Organización</h4>
+
+                                <p class="text-secondary">
+                                    Organización de información y desarrollo de actividades.
+                                </p>
+
+                                <span class="badge text-bg-success">Planificación</span>
+                                <span class="badge text-bg-secondary">Documentación</span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+
+                                <i class="bi bi-person-workspace display-4 text-warning"></i>
+
+                                <h4 class="mt-3">Personales</h4>
+
+                                <p class="text-secondary">
+                                    Competencias que aplico en mis trabajos y actividades.
+                                </p>
+
+                                <span class="badge text-bg-warning">Responsabilidad</span>
+                                <span class="badge text-bg-primary">Creatividad</span>
+                                <span class="badge text-bg-success">Adaptabilidad</span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="py-5">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <span class="badge text-bg-warning rounded-pill p-2">
+                        EXPERIENCIAS ACADÉMICAS
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-3">
+                        Mis proyectos
+                    </h2>
+
+                    <p class="text-secondary">
+                        Proyectos desarrollados como parte de mi aprendizaje.
+                    </p>
+                </div>
+
+                <div id="carrusel" class="carousel slide"
+                    data-bs-ride="carousel">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carrusel"
+                            data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Proyecto uno"></button>
+
+                        <button type="button" data-bs-target="#carrusel"
+                            data-bs-slide-to="1" aria-label="Proyecto dos"></button>
+
+                        <button type="button" data-bs-target="#carrusel"
+                            data-bs-slide-to="2" aria-label="Proyecto tres"></button>
+                    </div>
+
+                    <div class="carousel-inner pb-5">
+
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center">
+                                <div class="col-12 col-lg-9">
+
+                                    <div class="card tarjeta-proyecto border-0 shadow">
+                                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85"
+                                            class="card-img-top img-fluid"
+                                            alt="Computadora y desarrollo web">
+
+                                        <div class="card-body p-4">
+
+                                            <span class="badge text-bg-primary">
+                                                Desarrollo web
+                                            </span>
+
+                                            <h3 class="card-title mt-3">
+                                                Creación de sitios web
+                                            </h3>
+
+                                            <p class="card-text">
+                                                Diseño y construcción de páginas web
+                                                utilizando HTML y CSS, incorporando
+                                                contenido, imágenes, enlaces,
+                                                navegación y estilos personalizados.
+                                            </p>
+
+                                            <span class="badge text-bg-dark">HTML5</span>
+                                            <span class="badge text-bg-info">CSS3</span>
+                                            <span class="badge text-bg-secondary">Visual Studio Code</span>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-12 col-lg-9">
+
+                                    <div class="card tarjeta-proyecto border-0 shadow">
+                                        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1200&q=85"
+                                            class="card-img-top img-fluid"
+                                            alt="Trabajo de planificación y organización">
+
+                                        <div class="card-body p-4">
+
+                                            <span class="badge text-bg-success">
+                                                Caso de estudio
+                                            </span>
+
+                                            <h3 class="card-title mt-3">
+                                                Análisis del caso Uber
+                                            </h3>
+
+                                            <p class="card-text">
+                                                Desarrollo de un caso académico
+                                                mediante el análisis de datos,
+                                                procesamiento, información y acciones
+                                                necesarias para representar el
+                                                funcionamiento de un servicio.
+                                            </p>
+
+                                            <span class="badge text-bg-success">Análisis</span>
+                                            <span class="badge text-bg-primary">Organización</span>
+                                            <span class="badge text-bg-warning">Trabajo en equipo</span>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-12 col-lg-9">
+
+                                    <div class="card tarjeta-proyecto border-0 shadow">
+                                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85"
+                                            class="card-img-top img-fluid"
+                                            alt="Proyecto digital y aprendizaje">
+
+                                        <div class="card-body p-4">
+
+                                            <span class="badge text-bg-danger">
+                                                Proyecto web informativo
+                                            </span>
+
+                                            <h3 class="card-title mt-3">
+                                                Página sobre Marjane Satrapi
+                                            </h3>
+
+                                            <p class="card-text">
+                                                Elaboración de una página web
+                                                informativa sobre Marjane Satrapi,
+                                                presentando su biografía,
+                                                trayectoria y contribuciones
+                                                mediante contenido organizado
+                                                y recursos visuales.
+                                            </p>
+
+                                            <span class="badge text-bg-primary">HTML</span>
+                                            <span class="badge text-bg-danger">Investigación</span>
+                                            <span class="badge text-bg-info">Diseño web</span>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button"
+                        data-bs-target="#carrusel" data-bs-slide="prev"
+                        aria-label="Proyecto anterior">
+                        <span class="carousel-control-prev-icon bg-primary rounded-circle"
+                            aria-hidden="true"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button"
+                        data-bs-target="#carrusel" data-bs-slide="next"
+                        aria-label="Siguiente proyecto">
+                        <span class="carousel-control-next-icon bg-primary rounded-circle"
+                            aria-hidden="true"></span>
+                    </button>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="formacion" class="py-5 bg-light">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <span class="badge text-bg-info rounded-pill p-2">
+                        MI FORMACIÓN
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-3">
+                        Formación académica
+                    </h2>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-12 col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+
+                                <span class="badge text-bg-primary">
+                                    Actualmente
+                                </span>
+
+                                <i class="bi bi-mortarboard display-4 text-primary d-block mt-3"></i>
+
+                                <h4 class="mt-3">
+                                    Ingeniería de Sistemas
+                                </h4>
+
+                                <p class="text-secondary">
+                                    Formación universitaria en el área de
+                                    tecnología, programación, sistemas de
+                                    información y resolución de problemas.
+                                    Universidad Nacional de Cajamarca (UNC)
+                                </p>
+
+                                <p class="mb-0">
+                                    <i class="bi bi-book text-primary"></i>
+                                    Estudios universitarios en curso
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4">
+
+                                <span class="badge text-bg-success">
+                                    Complementario
+                                </span>
+
+                                <i class="bi bi-pc-display display-4 text-success d-block mt-3"></i>
+
+                                <h4 class="mt-3">
+                                    Herramientas digitales
+                                </h4>
+
+                                <p class="text-secondary">
+                                    Aprendizaje de herramientas para el
+                                    desarrollo web, diseño de interfaces,
+                                    programación y elaboración de proyectos.
+                                    Python, CSS, HTML, Bootstrap, JavaScript y GitHub.
+                                </p>
+
+                                <p class="mb-0">
+                                    <i class="bi bi-lightbulb text-success"></i>
+                                    Aprendizaje continuo
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-5 bg-primary text-white">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <span class="badge text-bg-warning rounded-pill p-2">
+                        CONECTEMOS
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-3">
+                        Contacto
+                    </h2>
+
+                    <p class="lead">
+                        ¡Me encantaría conectar y seguir aprendiendo!
+                    </p>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                    <div class="col">
+                        <div class="card text-center h-100 border-0 shadow">
+                            <div class="card-body p-4">
+
+                                <i class="bi bi-envelope display-4 text-primary"></i>
+
+                                <h5 class="mt-3">Correo electrónico</h5>
+
+                                <a href="mailto:ecollantesm_24_2@unc.edu.pe"
+                                    class="link-primary">
+                                    ecollantesm_24_2@unc.edu.pe
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card text-center h-100 border-0 shadow">
+                            <div class="card-body p-4">
+
+                                <i class="bi bi-geo-alt display-4 text-danger"></i>
+
+                                <h5 class="mt-3">Ubicación</h5>
+
+                                <p class="mb-0">
+                                    Cajamarca, Perú
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card text-center h-100 border-0 shadow">
+                            <div class="card-body p-4">
+
+                                <i class="bi bi-whatsapp display-4 text-success"></i>
+
+                                <h5 class="mt-3">WhatsApp</h5>
+
+                                <a href="https://wa.me/51928495013?text=Hola%2C%20vi%20tu%20portafolio%20y%20quisiera%20contactarte."
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="link-success">
+                                    +(51) 928 495 013
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-12 col-md-6 text-center text-md-start">
+                    <p class="mb-1 fw-semibold">
+                        <i class="bi bi-stars text-warning"></i>
+                        Mi portafolio personal
+                    </p>
+
+                    <small class="text-white-50">
+                        Creado con HTML y Bootstrap
+                    </small>
+                </div>
+
+                <div class="col-12 col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <a href="#inicio" class="btn btn-outline-light rounded-circle">
+                        <i class="bi bi-arrow-up"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
