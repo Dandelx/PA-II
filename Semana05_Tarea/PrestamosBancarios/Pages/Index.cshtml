@@ -1,0 +1,66 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Préstamos Bancarios";
+}
+
+<div class="container">
+    <h1>Préstamos Bancarios</h1>
+
+    <form method="post">
+        <div class="mb-3">
+            <label class="form-label">Cliente</label>
+            <input asp-for="Cliente" type="text" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Monto Préstamo</label>
+            <input asp-for="MontoPrestamo" type="number" step="0.01" class="form-control" />
+        </div>
+
+        <div class="row">
+            <div class="col-12 col-md-6 mb-3">
+                <label class="form-label">Tasa Interés (%)</label>
+                <input asp-for="TasaInteres" type="number" step="0.01" class="form-control" />
+            </div>
+
+            <div class="col-12 col-md-6 mb-3">
+                <label class="form-label">Número Cuotas</label>
+                <input asp-for="NumeroCuotas" type="number" class="form-control" />
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Calcular Cronograma</button>
+    </form>
+
+    @if (Model.MostrarCronograma)
+    {
+        <div class="table-responsive mt-4">
+            <table class="table table-bordered table-striped">
+                <thead class="table-success">
+                    <tr>
+                        <th>Cuota</th>
+                        <th>Capital Pagado</th>
+                        <th>Interés</th>
+                        <th>Total Cuota</th>
+                        <th>Capital Pendiente</th>
+                        <th>Fecha</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var cuota in Model.ListaCuotas)
+                    {
+                        <tr>
+                            <td>@cuota.Numero</td>
+                            <td>@cuota.CapitalPagado.ToString("N2")</td>
+                            <td>@cuota.Interes.ToString("N2")</td>
+                            <td>@cuota.TotalCuota.ToString("N2")</td>
+                            <td>@cuota.CapitalPendiente.ToString("N2")</td>
+                            <td>@cuota.Fecha</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>
